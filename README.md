@@ -5,7 +5,7 @@
 <p align="left">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Global-Benefits-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Benefits-Administration?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Benefits-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Benefits-Administration?style=social" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -53,15 +53,15 @@ A curated, SEO-friendly directory of leading **global benefits administration pl
 
 ## 🏠 Open-Source Self-Hosted Platforms
 
-*Complete or near-complete platforms designed for self-hosting that include benefits administration, allowances, or foundational HR/insurance infrastructure, sorted by GitHub stars (descending).*
+*Complete or near-complete platforms designed for self-hosting that include benefits administration, allowances, or foundational HR/insurance infrastructure, sorted by GitHub_Stars (descending).*
 
-- **Frappe HR** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) – Comprehensive open-source HRMS with modules for employee lifecycle, leave, payroll, and **benefits-related features** (perks, expense claims, salary structures with flexible benefit components). Built on the Frappe framework with Docker deployment support.  
+- **Frappe HR** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) – Comprehensive open-source HRMS with modules for employee lifecycle, leave, payroll, and **benefits-related features** (perks, expense claims, salary structures with flexible benefit components). Built on the Frappe framework with Docker deployment support.  
   `https://github.com/frappe/hrms`
 
-- **Horilla** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers) – Modern, Django-based open-source HRMS featuring attendance, leave management, asset tracking, expense claims, and automated payroll calculations with configurable allowances and deductions.  
+- **Horilla** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers) – Modern, Django-based open-source HRMS featuring attendance, leave management, asset tracking, expense claims, and automated payroll calculations with configurable allowances and deductions.  
   `https://github.com/horilla/horilla-hr`
 
-- **OrangeHRM** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) – Mature open-source HR management system offering employee self-service, leave/time tracking, performance management, and extensible benefits/payroll integrations.  
+- **OrangeHRM** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) – Mature open-source HR management system offering employee self-service, leave/time tracking, performance management, and extensible benefits/payroll integrations.  
   `https://github.com/orangehrm/orangehrm`
 
 - **openIMIS** – Open-source digital public good for managing health financing and social protection programs. Used by governments and insurers across 14+ countries to administer health insurance enrollment, claims, and beneficiary management for over 39 million people.  
@@ -76,12 +76,12 @@ A curated, SEO-friendly directory of leading **global benefits administration pl
 
 ## 🧰 Open-Source Frameworks & Libraries
 
-*Libraries and specialized tools for benefits administration, HSA optimization, and HR benefits modules, sorted by GitHub stars (descending).*
+*Libraries and specialized tools for benefits administration, HSA optimization, and HR benefits modules, sorted by GitHub_Stars (descending).*
 
-- **Euron Open HRMS** [![GitHub stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers) – MIT-licensed HR platform that includes a **benefits** module alongside payroll, leave, and employee management. Supports family benefits, perks, and configurable benefit offerings within each workspace.  
+- **Euron Open HRMS** [![GitHub_Stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers) – MIT-licensed HR platform that includes a **benefits** module alongside payroll, leave, and employee management. Supports family benefits, perks, and configurable benefit offerings within each workspace.  
   `https://github.com/euron-sde-team/euron-open-hrms`
 
-- **Open-HR** [![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/open-hr?style=social&color=white)](https://github.com/ishandutta2007/open-hr/stargazers) – Community-driven open-source HR and payroll platform positioning itself as an alternative to Deel, Rippling, Gusto, and Oyster. Lists **Benefits Administration** (health insurance, retirement plans) as a core planned feature under the MIT License.  
+- **Open-HR** [![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/open-hr?style=social&color=white)](https://github.com/ishandutta2007/open-hr/stargazers) – Community-driven open-source HR and payroll platform positioning itself as an alternative to Deel, Rippling, Gusto, and Oyster. Lists **Benefits Administration** (health insurance, retirement plans) as a core planned feature under the MIT License.  
   `https://github.com/ishandutta2007/open-hr`
 
 - **Shoebox+** – Open-source, AI-powered Health Savings Account (HSA) optimization platform. Helps users manage contributions, preserve medical expense receipts, plan reimbursements, evaluate employer benefits, and model tax strategies (AGPL-3.0).  
@@ -91,12 +91,12 @@ A curated, SEO-friendly directory of leading **global benefits administration pl
 
 ## 🧱 Related Open-Source Building Blocks
 
-*Tools that address adjacent components of benefits administration, such as insurance policy lifecycle or social benefit issuance, sorted by GitHub stars (descending).*
+*Tools that address adjacent components of benefits administration, such as insurance policy lifecycle or social benefit issuance, sorted by GitHub_Stars (descending).*
 
-- **Yosef** [![GitHub stars](https://img.shields.io/github/stars/yurisantosmelo/Yosef?style=social&color=white)](https://github.com/yurisantosmelo/Yosef/stargazers) – Open-source microservices platform for the insurance industry, covering quotation management, policy creation, and claims lifecycle.  
+- **Yosef** [![GitHub_Stars](https://img.shields.io/github/stars/yurisantosmelo/Yosef?style=social&color=white)](https://github.com/yurisantosmelo/Yosef/stargazers) – Open-source microservices platform for the insurance industry, covering quotation management, policy creation, and claims lifecycle.  
   `https://github.com/yurisantosmelo/Yosef`
 
-- **Forus** [![GitHub stars](https://img.shields.io/github/stars/teamforus/Forus?style=social&color=white)](https://github.com/teamforus/Forus/stargazers) – Open-source multi-tenant SaaS platform for issuing and managing social benefits (vouchers, reimbursements, direct payouts) with eligibility validation.  
+- **Forus** [![GitHub_Stars](https://img.shields.io/github/stars/teamforus/Forus?style=social&color=white)](https://github.com/teamforus/Forus/stargazers) – Open-source multi-tenant SaaS platform for issuing and managing social benefits (vouchers, reimbursements, direct payouts) with eligibility validation.  
   `https://github.com/teamforus/Forus`
 
 ---
@@ -107,7 +107,7 @@ Contributions are welcome! If you know of an open-source benefits administration
 
 **Guidelines:**
 - Open-source tools are prioritized.
-- Include a brief description, repository link, and GitHub stars badge (`style=social&color=white`).
+- Include a brief description, repository link, and GitHub_Stars_Badge (`style=social&color=white`).
 - Ensure the tool is actively maintained or has meaningful working code.
 - Distinguish between corporate benefits (employer-sponsored) and social/public benefits platforms.
 
@@ -131,3 +131,12 @@ You can also support my open-source work by buying me a coffee via the [GitHub S
 ---
 
 🌟 **Star this repo if you find it useful!** 🌟
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Global-Benefits-Administration&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Global-Benefits-Administration_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Global-Benefits-Administration_growth.svg">
+  </picture>
+</a>
