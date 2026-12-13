@@ -1,90 +1,132 @@
-# Awesome-Global-Benefits-Administration
+![Awesome Global Benefits Administration](assets/banner.svg)
 
-# Awesome-Global-Benefits-Administration
-> Top Global Benefits Administration (Opensource) 🌟 Star if you like it! 🌟
+# 🌍 Awesome Global Benefits Administration
 
-A curated list of leading commercial global benefits administration platforms and their open-source equivalents. The primary focus is on **open-source** software for employee benefits, health savings accounts, insurance administration, and self-hosted HRMS platforms that include benefits modules.
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Global-Benefits-Administration/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Benefits-Administration?style=social" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-## Contents
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-- [Open-Source Frameworks & Libraries](#open-source-frameworks--libraries)
-- [Open-Source Self-Hosted Platforms](#open-source-self-hosted-platforms)
-- [Related Open-Source Building Blocks](#related-open-source-building-blocks)
-- [Contributing](#contributing)
+> 🚀 Top Global Benefits Administration (Open-Source & SaaS) 🌟 Star if you find it useful! 🌟
 
----
+A curated, SEO-friendly directory of leading **global benefits administration platforms**, **employee benefits software**, and **open-source HRMS / benefits administration tools**. The primary focus is on **open-source** software for employee benefits, Health Savings Accounts (HSA/FSA), insurance policy administration, and self-hosted HRMS platforms with benefits modules, alongside a transparent comparison of commercial SaaS and Employer of Record (EOR) providers.
 
-## SaaS / Hosted Platforms
-
-*Commercial cloud-based benefits administration and global employment platforms with benefits modules.*
-
-- **Deel Benefits Administration** – Global payroll and HR platform with integrated benefits administration for international teams, covering health insurance, retirement, and local statutory benefits across 100+ countries.
-- **Rippling Global Benefits** – Unified HR, IT, and finance platform with a dedicated benefits administration module for US and global employees, including enrollment, carrier connections, and payroll deduction sync.
-- **Kota** – Modern benefits administration platform for SMBs, offering health insurance, retirement, and lifestyle benefits with payroll integration and a self-service employee experience.
-- **Benepass** – Flexible benefits platform centered on a single card and pre-tax accounts (HSA, FSA, HRA), Lifestyle Spending Accounts (LSAs), and commuter benefits for employers [citation:2].
-- **Forma** – Life benefits platform offering flexible spending accounts (FSA, HSA, Commuter, LSA) with a modern employee experience and employer-funded lifestyle benefits.
-- **Remote Benefits** – Global HR platform with benefits administration for distributed teams, covering local health insurance, retirement plans, and statutory benefits in supported countries.
-- **Oyster Benefits** – Global employment platform with benefits management for international employees, including local statutory benefits and supplemental offerings.
-- **Gusto Benefits** – US-focused payroll and HR platform with integrated health insurance, 401(k), workers' comp, and other benefits administration for small businesses.
-- **SafetyWing** – Insurance and benefits platform for remote workers and global teams, offering health insurance, travel medical insurance, and a global benefits suite.
-- **Allianz Care** – Global health insurance and employee benefits provider offering international health plans, life and disability coverage, and expatriate benefits administration.
+## 📑 Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🏠 Open-Source Self-Hosted Platforms](#-open-source-self-hosted-platforms)
+- [🧰 Open-Source Frameworks & Libraries](#-open-source-frameworks--libraries)
+- [🧱 Related Open-Source Building Blocks](#-related-open-source-building-blocks)
+- [🤝 Contributing](#-contributing)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
 ---
 
-## Open-Source Frameworks & Libraries
+## 📊 Sector Overview & Market Dynamics
 
-*Libraries and specialized tools that address specific components of benefits administration, such as HSA optimization, insurance policy management, or HR benefits modules.*
-
-- **Shoebox+** – Open-source, AI-powered Health Savings Account (HSA) optimization platform. Helps users manage contributions, preserve medical expense receipts, plan reimbursements, evaluate employer benefits, and model tax strategies. AGPL-3.0 licensed [citation:7].  
-  `https://gitlab.com/Roxanne_Ardary/shoebox`
-
-- **Euron Open HRMS** – MIT-licensed HR platform that includes a **benefits** module alongside payroll, leave, and employee management. Supports family benefits, perks, and configurable benefit offerings within each workspace [citation:4].  
-  `https://github.com/euron-sde-team/euron-open-hrms`
-
-- **Open-HR** – Community-driven open-source HR and payroll platform explicitly positioning itself as an alternative to Deel, Rippling, Gusto, and Oyster. Lists **Benefits Administration** (health insurance, retirement plans) as a core planned feature under the MIT License [citation:5].  
-  `https://github.com/ishandutta2007/open-hr`
+- **Estimated Market Size:** The global benefits administration software market is valued at approximately **$1.8 billion to $2.01 billion** (2025–2026), expanding at a **10% to 11.8% CAGR** driven by cloud adoption, AI-powered benefits navigation, and cross-border compliance complexity.
+- **Market Structure:** The sector is **fragmented to moderately concentrated**—highly fragmented across hundreds of regional and niche point-solution startups (due to country-specific healthcare and labor laws), while moderately concentrated at the enterprise top tier where major HCM and payroll conglomerates command significant market share.
 
 ---
 
-## Open-Source Self-Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
-*Complete or near-complete platforms designed for self-hosting that include benefits administration capabilities or serve as foundational infrastructure for employer-sponsored benefits.*
+*Commercial cloud-based benefits administration, global payroll, and Employer of Record (EOR) platforms, sorted by company size (valuation/revenue, descending).*
 
-- **Frappe HR** – Comprehensive open-source HRMS with modules for employee lifecycle, leave, payroll, and **benefits-related features** (perks, expense claims, salary structures with benefit components). Built on the Frappe framework with Docker deployment support [citation:9].  
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Deel Benefits Administration** | Global payroll, EOR, and HR platform with integrated health insurance, retirement, and statutory benefits across 100+ countries. | Core HR from **$5/employee/mo**; Global Payroll from **$29/employee/mo**; EOR from **$599/employee/mo**. | Free HRIS tier for basic team management (small teams); no free trial on EOR/Payroll (demo-led). | **~$17.3B valuation** ($1.5B+ ARR) |
+| **Rippling Global Benefits** | Unified HR, IT, and finance platform with benefits enrollment, carrier connections, and payroll deduction sync. | ~$40/mo base + **$8–$35+/employee/mo**; EOR from **$499+/employee/mo**. | **14-day free trial** on standalone IT/Device management; no free trial on core HR/Benefits (sales-led demo). | **~$16.8B valuation** ($1B+ ARR) |
+| **Allianz Care** | Enterprise international health insurance, life/disability coverage, and expatriate benefits administration. | Custom corporate/expat quotes starting from **~$150–$300+/member/mo** depending on age, region, and deductible. | **0-day trial** (regulated insurance); free census quotes and cost-benefit breakdowns via brokers. | **€10B+ revenue** (Allianz Partners; backed by Allianz SE) |
+| **Gusto Benefits** | US-focused payroll and HR platform with integrated health insurance, 401(k), and workers' comp for SMBs. | Simple plan: **$49/mo base + $6/employee/mo** (Plus: $80 + $12/emp; Premium: $180 + $22/emp). | **Free software setup & onboarding** ($0 until first payroll run); occasional short trials on add-ons. | **~$9.5B valuation** |
+| **Remote Benefits** | Global HR and EOR platform for distributed teams covering local health insurance, retirement, and statutory benefits. | Global Payroll from **$29/employee/mo**; Contractors **$29/mo**; EOR from **$599/employee/mo**. | **Permanently free Remote HRIS tier** for internal employee records; **30-day free trial** for Contractor Management. | **~$3B+ valuation** |
+| **Oyster Benefits** | Global employment platform with statutory and supplemental benefits management for international teams. | Global Contractors **$29/contractor/mo**; EOR from **$599–$699/employee/mo**. | **30-day free trial** for Contractor Management (up to 1st month free); no free trial on EOR. | **~$1B+ valuation** |
+| **SafetyWing** | Travel medical and global health insurance (*Remote Health*) built for remote workers, startups, and digital nomads. | Nomad Insurance from **$42–$45/4 weeks**; Remote Health from **$162/member/mo** (ages 18–39). | **0-day trial** (regulated insurance); free instant online quote calculator with no commitment. | **$195M valuation** ($46.5M raised) |
+| **Benepass** | Flexible benefits platform powered by a single Visa card for pre-tax accounts (HSA, FSA, HRA), LSAs, and commuter benefits. | Estimated **$4–$12/employee/mo** platform fee (plus distributed benefit funds). | **0-day public trial**; free interactive product demos and custom pilot discussions via sales. | **$74.4M raised** (Series B) |
+| **Forma** | Global life benefits and Lifestyle Spending Account (LSA) platform for customizable employee perks and stipends. | Estimated **$6–$12/user/mo** base (+ $1–$4/user/mo per extra module; custom onboarding fee). | **0-day public trial**; free prospect demos and customized ROI/pricing calculators upon request. | **$55M+ raised** (Series B) |
+| **Kota** | Embedded insurance, pensions, and employee benefits infrastructure for UK/EU startups and scaleups. | Startup (1–30 emp): **£9/employee/mo**; Scaleup (31–200 emp): **£6/employee/mo**. | **0-day public trial**; free personalized product demo via sales. | **$22.9M raised** (Series A) |
+
+---
+
+## 🏠 Open-Source Self-Hosted Platforms
+
+*Complete or near-complete platforms designed for self-hosting that include benefits administration, allowances, or foundational HR/insurance infrastructure, sorted by GitHub stars (descending).*
+
+- **Frappe HR** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) – Comprehensive open-source HRMS with modules for employee lifecycle, leave, payroll, and **benefits-related features** (perks, expense claims, salary structures with flexible benefit components). Built on the Frappe framework with Docker deployment support.  
   `https://github.com/frappe/hrms`
 
-- **openIMIS** – Open-source digital public good for managing health financing and social protection programs. Used by governments and insurers across 14+ countries to administer health insurance enrollment, claims, and beneficiary management for over 39 million people [citation:1][citation:6]. While focused on public/social health insurance rather than corporate benefits, it is the most mature open-source platform for large-scale health benefits administration.  
+- **Horilla** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers) – Modern, Django-based open-source HRMS featuring attendance, leave management, asset tracking, expense claims, and automated payroll calculations with configurable allowances and deductions.  
+  `https://github.com/horilla/horilla-hr`
+
+- **OrangeHRM** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) – Mature open-source HR management system offering employee self-service, leave/time tracking, performance management, and extensible benefits/payroll integrations.  
+  `https://github.com/orangehrm/orangehrm`
+
+- **openIMIS** – Open-source digital public good for managing health financing and social protection programs. Used by governments and insurers across 14+ countries to administer health insurance enrollment, claims, and beneficiary management for over 39 million people.  
   `https://openimis.org`
 
-- **COOG (Coopengo)** – Open-source core insurance software for insurers, brokers, mutuals, and provident institutions. Covers policy administration and benefits management for health and social protection products. Commercial support available from Coopengo [citation:3].  
-  *(Search GitHub / Coopengo for open-source availability; product is open-source core with commercial editions)*
+- **COOG (Coopengo)** – Open-source core insurance software for insurers, brokers, mutuals, and provident institutions. Covers policy administration and benefits management for health and social protection products.  
+  `https://www.coopengo.com`
 
-- **Employee Benefits Administration (WBSP)** – Open-source, self-hostable platform for employer-sponsored benefits: open enrollment, EDI 834 carrier integration, ACA/COBRA compliance, pre-tax election handling (IRS Section 125), and HIPAA-compliant deployment. Targets SMBs and regulated employers needing on-premises operation [citation:12].  
-  *(Referenced as an open-source specification/platform; search GitHub for "Employee Benefits Administration" self-hosted)*
+- **Employee Benefits Administration (WBSP)** – Open-source, self-hostable specification/platform for employer-sponsored benefits: open enrollment, EDI 834 carrier integration, ACA/COBRA compliance, pre-tax election handling (IRS Section 125), and HIPAA-compliant deployment.
 
 ---
 
-## Related Open-Source Building Blocks
+## 🧰 Open-Source Frameworks & Libraries
 
-*Tools that address adjacent components of benefits administration, such as insurance policy lifecycle, social benefit issuance, or HR benefits infrastructure.*
+*Libraries and specialized tools for benefits administration, HSA optimization, and HR benefits modules, sorted by GitHub stars (descending).*
 
-- **Yosef** – Open-source microservices platform for the insurance industry, covering quotation management, policy creation, and claims lifecycle. Useful as a foundational layer for building benefits products that require policy and claims administration [citation:8].  
-  `https://github.com/elyosemite/Yosef`
+- **Euron Open HRMS** [![GitHub stars](https://img.shields.io/github/stars/euron-sde-team/euron-open-hrms?style=social&color=white)](https://github.com/euron-sde-team/euron-open-hrms/stargazers) – MIT-licensed HR platform that includes a **benefits** module alongside payroll, leave, and employee management. Supports family benefits, perks, and configurable benefit offerings within each workspace.  
+  `https://github.com/euron-sde-team/euron-open-hrms`
 
-- **Forus** – Open-source multi-tenant SaaS platform for issuing and managing social benefits (vouchers, reimbursements, direct payouts). Designed for municipalities and charities; applicable to benefits administration workflows involving eligibility validation and provider networks [citation:15].  
+- **Open-HR** [![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/open-hr?style=social&color=white)](https://github.com/ishandutta2007/open-hr/stargazers) – Community-driven open-source HR and payroll platform positioning itself as an alternative to Deel, Rippling, Gusto, and Oyster. Lists **Benefits Administration** (health insurance, retirement plans) as a core planned feature under the MIT License.  
+  `https://github.com/ishandutta2007/open-hr`
+
+- **Shoebox+** – Open-source, AI-powered Health Savings Account (HSA) optimization platform. Helps users manage contributions, preserve medical expense receipts, plan reimbursements, evaluate employer benefits, and model tax strategies (AGPL-3.0).  
+  `https://gitlab.com/Roxanne_Ardary/shoebox`
+
+---
+
+## 🧱 Related Open-Source Building Blocks
+
+*Tools that address adjacent components of benefits administration, such as insurance policy lifecycle or social benefit issuance, sorted by GitHub stars (descending).*
+
+- **Yosef** [![GitHub stars](https://img.shields.io/github/stars/yurisantosmelo/Yosef?style=social&color=white)](https://github.com/yurisantosmelo/Yosef/stargazers) – Open-source microservices platform for the insurance industry, covering quotation management, policy creation, and claims lifecycle.  
+  `https://github.com/yurisantosmelo/Yosef`
+
+- **Forus** [![GitHub stars](https://img.shields.io/github/stars/teamforus/Forus?style=social&color=white)](https://github.com/teamforus/Forus/stargazers) – Open-source multi-tenant SaaS platform for issuing and managing social benefits (vouchers, reimbursements, direct payouts) with eligibility validation.  
   `https://github.com/teamforus/Forus`
 
 ---
 
-## Contributing
+## 🤝 Contributing
 
 Contributions are welcome! If you know of an open-source benefits administration tool, HSA/FSA platform, insurance policy engine, or self-hosted HRMS with benefits modules that should be included, please open a pull request.
 
 **Guidelines:**
 - Open-source tools are prioritized.
-- Include a brief description and the repository link.
+- Include a brief description, repository link, and GitHub stars badge (`style=social&color=white`).
 - Ensure the tool is actively maintained or has meaningful working code.
 - Distinguish between corporate benefits (employer-sponsored) and social/public benefits platforms.
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Global-Benefits-Administration&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Global-Benefits-Administration&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Global Benefits Administration**! 🙏  
+If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new open-source tools
+- 📢 **Sharing** it with your team or HR/engineering community
+
+You can also support my open-source work by buying me a coffee via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007) ☕.
 
 ---
 
